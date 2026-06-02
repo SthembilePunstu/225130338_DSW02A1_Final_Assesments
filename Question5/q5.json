@@ -1,0 +1,16 @@
+//5.1
+{
+  "ticketId": "T104",
+  "studentNumber": 225130338,
+  "fullName": "Sithole",
+  "email": "sithole@uj.ac.za",
+  "issueCategory": "Software",
+  "priorityLevel": "Low",
+  "description": "My student number ends with 338 and I need software activation help"
+}
+
+
+/*Question 5.4
+The Limitation: Testing with Postman is completely manual. 
+You have to click the "Send" button yourself every single time to check your code, which takes too much time.
+The Improvement: Use Automated Testing tools like Jest or Supertest. This allows the computer to run all your API tests automatically in one second.*/
